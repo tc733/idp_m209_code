@@ -1,6 +1,6 @@
 import time
 from machine import Pin, PWM, I2C, ADC, Timer
-from libs.VL53L0X.VL53L0X import VL53L0X
+from VL53L0X.VL53L0X import VL53L0X
 
 
 ### PIN NUMBERS
