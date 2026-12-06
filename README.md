@@ -1,4 +1,4 @@
-LINK TO OUR WORKING GITHUB REPOSITORY WITH ALL SOFTWARE, MECHANICAL, AND ELECTRICAL FILES: https://github.com/ichasepigeons/partiB-IDP-M209
+Link to original repo with all files: https://github.com/ichasepigeons/partiB-IDP-M209
 
 # M209 robot software
 
