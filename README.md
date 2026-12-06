@@ -1,3 +1,5 @@
+LINK TO OUR WORKING GITHUB REPOSITORY WITH ALL SOFTWARE, MECHANICAL, AND ELECTRICAL FILES: https://github.com/ichasepigeons/partiB-IDP-M209
+
 # M209 robot software
 
 The competition controller runs on a Raspberry Pi Pico under MicroPython. `main.py` is the program entry point. `robot.py` contains the `Robot` class and the hardware interfaces for motion, ranging, magnetic polarity detection, and signals. [Program source](main.py) · [Robot and hardware source](robot.py)
