@@ -9,7 +9,7 @@ The competition controller runs on a Raspberry Pi Pico under MicroPython. `main.
 3. **Competition run.** `main()` sets both drive motor PWM outputs to zero, starts yellow blinking with a 500 ms toggle interval, and calls `robot.competition_2()`, the top-rack-first route used in the final competition. When the routine returns, `main()` turns yellow off and sets both motor outputs to zero again. The program then waits for a reset.
 4. **Stop and reset.** Once the interrupt is armed, a later press takes GP11 from `1` to `0` and invokes `reset_irq()` during or after the run. The handler calls `robot.brake()` to zero both drive motor PWM outputs and `robot.idle()` to park the gripper and lift. After the servos settle, it waits two more seconds and calls `machine.reset()`. The Pico restarts and waits for a new start press.
 
-To use the alternate route, replace `robot.competition_2()` inside `main()` with `robot.competition_1()`, which starts at lower rack B. Another procedure can be called at the same point if it can begin from the competition starting position. [Procedure call](main.py#L56)
+To use the alternate route, replace `robot.competition_2()` inside `main()` with `robot.competition_1()`, which starts at lower rack B. Another procedure can be called at the same point if it can begin from the competition starting position. [Procedure call](main.py#L55)
 
 ## Robot class
 
